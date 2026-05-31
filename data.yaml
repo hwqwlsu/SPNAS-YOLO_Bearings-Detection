@@ -1,0 +1,9 @@
+train: /root/ultralytics-main-05r1/datasets/train/images
+val: /root/ultralytics-main-05r1/datasets/val/images
+test: /root/ultralytics-main-05r1/datasets/test/images
+
+nc: 3  # 修改类别数
+names: [ 'cashang', 'aocao', 'huahen' ]  # 英文缩写对应：
+
+
+
